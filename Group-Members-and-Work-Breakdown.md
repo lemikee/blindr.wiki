@@ -1,5 +1,8 @@
 ## Group Members
-Joey Fernandez, Josh Zhao, Josh Kim-Biggs, Mike Le
+Joey Fernandez - Frontend Lead
+Josh Zhao - Flex Lead
+Josh Kim-Biggs - Backend Lead
+Mike Le - Team Lead
 
 ## Work Breakdown
 
