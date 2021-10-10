@@ -4,3 +4,8 @@
 * Users and employers can chat when they're matched
 * Super-like - Employer can see more engaging description of applicant, custom message
 * Companies can create job listings
+
+### Bonus Features
+* LinkedIn API
+* Data visualization of apps applied to, success rate, etc
+* Users can see if their friends work at a company that is hiring
